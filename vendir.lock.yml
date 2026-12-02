@@ -10,10 +10,11 @@ directories:
   path: helm/kyverno-crds/charts/crds
 - contents:
   - git:
-      commitTitle: 'feat: add compensating controls to PolicyException (#127)...'
-      sha: a58ce85f79531202aae7da8a80b3734c592a5242
+      commitTitle: 'feat: add enabled field to PodControllersGenerationConfiguration
+        (#114)...'
+      sha: d44047276e733ee027ebc5040dd60d141d9e59ae
       tags:
-      - v0.0.1-alpha.5
+      - v0.0.1-alpha.6
     path: .
   path: helm/kyverno-crds/charts/kyverno-api
 kind: LockConfig
